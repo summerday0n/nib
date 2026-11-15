@@ -1,5 +1,5 @@
-#ifndef EDIOTR_HPP
-#define EDIOTR_HPP
+#ifndef EDITOR_HPP
+#define EDITOR_HPP
 
 #include <string>
 #include <utility>
